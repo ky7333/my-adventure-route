@@ -17,7 +17,7 @@ services:
       retries: 10
 
   graphhopper:
-    image: israelhikingmap/graphhopper:latest
+    image: israelhikingmap/graphhopper:latest@sha256:e7486496bdfdd1a669a361985b82bea8c10d21ee2ac689b05d9d72ffdcc99a12
     container_name: adventure_graphhopper
     depends_on:
       postgres:
